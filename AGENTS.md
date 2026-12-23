@@ -9,11 +9,11 @@ This repository publishes the agent skills of TAÏGA Technologies. It holds no a
 
 ## Rules
 
-- Each `SKILL.md` matches the one served by the website at `https://taigacorporation.com/.well-known/agent-skills/<name>/SKILL.md`. The website is the reference: update this copy from it, do not edit the skill here first.
+- Each `SKILL.md` matches the one served by the website at `https://www.taiga-technologies.com/.well-known/agent-skills/<name>/SKILL.md`. The website is the reference: update this copy from it, do not edit the skill here first.
 - Write in English. No em dash or en dash.
-- Every fact comes from https://taigacorporation.com. Do not add prices, services or claims the website does not publish.
+- Every fact comes from https://www.taiga-technologies.com. Do not add prices, services or claims the website does not publish.
 - No secret, credential or client data.
 
 ## Using the skills
 
-To read the website, follow `skills/taiga-website/SKILL.md`: start with `https://taigacorporation.com/llms.txt`, then the Markdown version of each page (its address followed by `.md`). Respect the content signals in `https://taigacorporation.com/robots.txt`: no training or fine-tuning on the content.
+To read the website, follow `skills/taiga-website/SKILL.md`: start with `https://www.taiga-technologies.com/llms.txt`, then the Markdown version of each page (its address followed by `.md`). Respect the content signals in `https://www.taiga-technologies.com/robots.txt`: no training or fine-tuning on the content.

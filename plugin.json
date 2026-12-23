@@ -3,8 +3,8 @@
   "name": "taiga-technologies",
   "version": "1.0.0",
   "description": "Agent skills of TAÏGA Technologies: read the company website as Markdown, its services, its published prices and how to contact the team.",
-  "author": { "name": "TAÏGA Technologies", "url": "https://taigacorporation.com" },
-  "homepage": "https://taigacorporation.com",
+  "author": { "name": "TAÏGA Technologies", "url": "https://www.taiga-technologies.com" },
+  "homepage": "https://www.taiga-technologies.com",
   "repository": "https://github.com/Taiga-Technologies/agent-skills",
   "keywords": ["applied-ai", "cybersecurity", "company-information"]
 }
