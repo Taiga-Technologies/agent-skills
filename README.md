@@ -1,6 +1,6 @@
 # TAÏGA Technologies agent skills
 
-Agent skills published by [TAÏGA Technologies](https://taigacorporation.com), an Applied AI engineering team.
+Agent skills published by [TAÏGA Technologies](https://www.taiga-technologies.com), an Applied AI engineering team.
 
 | Skill | What it does |
 | --- | --- |
@@ -16,8 +16,8 @@ The repository is also an [Agent Plugin](https://agent-plugins.org) (`plugin.jso
 
 ## Where else to find it
 
-- Agent Skills index: https://taigacorporation.com/.well-known/agent-skills/index.json
-- Agentic Resource Discovery catalog: https://taigacorporation.com/.well-known/ard.json
-- llms.txt: https://taigacorporation.com/llms.txt
+- Agent Skills index: https://www.taiga-technologies.com/.well-known/agent-skills/index.json
+- Agentic Resource Discovery catalog: https://www.taiga-technologies.com/.well-known/ard.json
+- llms.txt: https://www.taiga-technologies.com/llms.txt
 
 The website is the reference: the skill served there is the current version.
