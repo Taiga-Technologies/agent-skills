@@ -44,4 +44,4 @@ In browsers that support WebMCP, each page exposes three tools: `list_pages`, `r
 
 ## Rules
 
-- Indexing, short excerpts and AI answers that cite the site with a link are welcome. Training or fine-tuning AI models on its content is not permitted (https://www.taiga-technologies.com/robots.txt).
+- Indexing, short excerpts and AI answers that cite the site with a link are welcome. Training or fine-tuning AI models on its content is permitted (https://www.taiga-technologies.com/robots.txt).

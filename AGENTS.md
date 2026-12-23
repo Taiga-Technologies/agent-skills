@@ -16,4 +16,4 @@ This repository publishes the agent skills of TAÏGA Technologies. It holds no a
 
 ## Using the skills
 
-To read the website, follow `skills/taiga-website/SKILL.md`: start with `https://www.taiga-technologies.com/llms.txt`, then the Markdown version of each page (its address followed by `.md`). Respect the content signals in `https://www.taiga-technologies.com/robots.txt`: no training or fine-tuning on the content.
+To read the website, follow `skills/taiga-website/SKILL.md`: start with `https://www.taiga-technologies.com/llms.txt`, then the Markdown version of each page (its address followed by `.md`). Respect the content signals in `https://www.taiga-technologies.com/robots.txt`: search, AI answers and training are allowed.
